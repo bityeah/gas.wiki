@@ -31,11 +31,22 @@ data | object | 数据内容
 
 ```
 {
-	"code": 200,
-	"message": "",
-	"data": {
-		"username": "bityeah" 
-		"id": 1
-	}
+  "time": 1501666695792,
+  "data": [
+    {
+      "id": 1, 
+      "tradeNo": "1111", 
+      "uid": 1, 
+      "source": 1,
+      "type": 1,
+      "payAccount": "1111",
+      "state": 1,
+      "amount": 1.00,
+      "payTime": 1501713481000,
+      "provinceName": "北京市"
+    }
+  ],
+  "code": 200,
+  "message": null
 }
 ```
