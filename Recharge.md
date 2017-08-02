@@ -35,15 +35,15 @@ data | object | 数据内容
   "data": [
     {
       "id": 1, 
-      "tradeNo": "1111", 
-      "uid": 1, 
-      "source": 1,
-      "type": 1,
-      "payAccount": "1111",
-      "state": 1,
-      "amount": 1.00,
-      "payTime": 1501713481000,
-      "provinceName": "北京市"
+      "tradeNo": "1111",  #流水号
+      "uid": 1,  #用户id
+      "source": 1, #支付方式：1.支付宝 2.微信 3.现金 4.银联 5.苹果支付
+      "type": 1, #付款类型：1.缴费 2.预付费
+      "payAccount": "1111", #付款账号
+      "state": 1, #交易状态 0.失败 1.成功
+      "amount": 1.00, #付款金额
+      "payTime": 1501713481000, #付款时间
+      "provinceName": "北京市" #付款地区
     }
   ],
   "code": 200,
