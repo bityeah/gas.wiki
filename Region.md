@@ -30,11 +30,32 @@ data | object | 数据内容
 
 ```
 {
-	"code": 200,
-	"message": "",
-	"data": {
-		"username": "bityeah" 
-		"id": 1
-	}
+  "time": 1501664400756,
+  "data": [
+    {
+      "id": 1,
+      "name": "北京",
+      "parentId": 0,
+      "pinyin": "beijing",
+      "suffix": "市",
+      "zipCode": "110000",
+      "code": "010",
+      "sort": 1,
+      "level": 1
+    },
+    {
+      "id": 12,
+      "name": "浙江",
+      "parentId": 0, #父id
+      "pinyin": "zhejiang",
+      "suffix": "省",
+      "zipCode": "330000", #邮政编码
+      "code": "", #区号
+      "sort": 12, #排序
+      "level": 1  #等级
+    }
+  ],
+  "code": 200,
+  "message": null
 }
 ```
