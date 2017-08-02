@@ -17,7 +17,7 @@
 
 参数 | 必选 | 类型 | 说明
 ---|---|---|---
-parentId | false | int | 区域id
+parentId | true | int | 区域id 等于0查省list
 
 #### 返回字段
 
