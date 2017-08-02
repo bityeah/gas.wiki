@@ -1,5 +1,5 @@
-#### 接口功能
-> 描述接口功能
+#### 用户列表
+> 用户列表及用户搜索
 
 #### url
 > /user/list
@@ -17,8 +17,8 @@
 
 参数 | 必选 | 类型 | 说明
 ---|---|---|---
-username | true | String | 用户名
-password | true | String | 密码
+uid | false | Long | 用户id
+whereStr | false | String | 搜索条件
 
 #### 接口示例
 
