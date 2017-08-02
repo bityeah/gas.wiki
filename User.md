@@ -2,13 +2,13 @@
 > 描述接口功能
 
 #### url
-> /user/update
+> /user/list
 
 #### 支持格式
 > json
 
 #### http请求方式
-> post
+> POST
 
 #### 是否需要登录
 > 否
@@ -20,13 +20,6 @@
 username | true | String | 用户名
 password | true | String | 密码
 
-#### 返回字段
-
-返回字段 | 字段类型 | 说明
----|---|---
-code | int | 返回结果状态
-message | String | 错误信息
-data | object | 数据内容
 #### 接口示例
 
 ```
