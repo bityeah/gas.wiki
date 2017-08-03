@@ -20,11 +20,11 @@
 uid | false | long | 用户id
 source | false | int | 支付方式：1.支付宝 2.微信 3.现金 4.银联 5.苹果支付
 payType | false | int | 付款类型：1.缴费 2.预付费
-state | false | String | 交易状态 0.失败 1.成功
-userType | false | String | 用户类型 1.个人用户 2.商业用户 
-provinceId | false | String | 省id
-page | false | String | page
-pageSize | false | String | pageSize
+state | false | int | 交易状态 0.失败 1.成功
+userType | false | int | 用户类型 1.个人用户 2.商业用户 
+provinceId | false | int | 省id
+page | false | int | page
+pageSize | false | int | pageSize
 
 #### 返回字段
 
